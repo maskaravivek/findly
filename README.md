@@ -6,6 +6,12 @@ An LLM agent (Claude) decides which stores to search and how to word each query.
 
 The repo has a Node.js/TypeScript API (Fastify + LangGraph.js) and a native Android client.
 
+## Demo
+
+Three live searches on the Android app: describing a product without knowing its name, describing a job, and comparing price and delivery speed across stores.
+
+<a href="docs/demo/findly-demo-x.mp4"><img src="docs/demo/findly-demo-poster.jpg" alt="Findly demo video: tap to play" width="320"></a>
+
 ## Setup
 
 You need Node 24+, pnpm 10+, a [SearchApi API key](https://www.searchapi.io) and an [Anthropic API key](https://console.anthropic.com).
