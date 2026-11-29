@@ -6,6 +6,8 @@ An LLM agent (Claude) decides which stores to search and how to word each query.
 
 The repo has a Node.js/TypeScript API (Fastify + LangGraph.js) and a native Android client.
 
+For a step-by-step walkthrough of how it's built, read the tutorial: [Building an Agentic AI Shopping Assistant with SearchApi](https://www.maskaravivek.com/post/building-agentic-ai-shopping-assistant-searchapi/).
+
 ## Demo
 
 Three live searches on the Android app: describing a product without knowing its name, describing a job, and comparing price and delivery speed across stores.
