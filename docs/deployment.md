@@ -7,7 +7,7 @@ The production vertical slice uses:
 - IP-based Cloudflare rate limits with no account or authentication service.
 - The Anthropic shopping agent (`claude-sonnet-5-5`) over SearchAPI retailer adapters.
 
-The public API base URL is `https://findly-api.maskaravivek.workers.dev/`.
+After deploying, the API is served at `https://findly-api.<your-subdomain>.workers.dev/`, where `<your-subdomain>` is your Cloudflare account's workers.dev subdomain. `wrangler deploy` prints the exact URL.
 
 ## Environment variables
 
@@ -49,7 +49,7 @@ The Worker routes every API request to one stable container instance, applies gl
 ## Verification
 
 ```bash
-BASE=https://findly-api.maskaravivek.workers.dev
+BASE=https://findly-api.<your-subdomain>.workers.dev
 curl --fail $BASE/edge-health
 curl --fail $BASE/health
 curl --fail $BASE/ready
@@ -65,7 +65,7 @@ curl --fail -X POST $BASE/v1/search \
 ```bash
 cd apps/android
 ./gradlew :app:assembleDebug \
-  -PapiBaseUrl=https://findly-api.maskaravivek.workers.dev/ \
+  -PapiBaseUrl=https://findly-api.<your-subdomain>.workers.dev/ \
   -PusesCleartextTraffic=false
 ```
 
